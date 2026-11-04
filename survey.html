@@ -1464,10 +1464,10 @@
         <div class="field"><textarea id="experience" name="experience" rows="3"></textarea></div>
       </div>
       <fieldset class="q">
-        <legend class="q-title"><span class="q-num">7</span>Name and email, so we can follow up.<span class="q-hint">Optional</span></legend>
+        <legend class="q-title"><span class="q-num">7</span>Name and email, so we can follow up.<span class="q-hint">Required</span></legend>
         <div class="form-row">
-          <div class="field"><label for="name">Name</label><input id="name" name="name" type="text" autocomplete="name"></div>
-          <div class="field"><label for="email">Email</label><input id="email" name="email" type="email" autocomplete="email"></div>
+          <div class="field"><label for="name">Name</label><input id="name" name="name" type="text" autocomplete="name" required></div>
+          <div class="field"><label for="email">Email</label><input id="email" name="email" type="email" autocomplete="email" required></div>
         </div>
       </fieldset>
 
@@ -1618,7 +1618,8 @@
       const r = collect();
       const any = r.why.length || r.spark || r.resonated || r.conversations || r.future || r.experience;
       if (!any) { status.textContent = 'Answer at least one question to submit your responses.'; return; }
-      if (r.email && !/^\S+@\S+\.\S+$/.test(r.email)) { status.textContent = 'Check your email address, or leave it blank.'; document.getElementById('email').focus(); return; }
+      if (!r.name) { status.textContent = 'Please add your name.'; document.getElementById('name').focus(); return; }
+      if (!/^\S+@\S+\.\S+$/.test(r.email)) { status.textContent = 'Please add a valid email address.'; document.getElementById('email').focus(); return; }
       btn.disabled = true; status.textContent = 'Submitting…';
       try {
         await sendToHubSpot(r);
