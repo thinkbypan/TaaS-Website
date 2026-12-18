@@ -1318,6 +1318,12 @@
   .form-success p{color:var(--ink);font-size:15px;}
 
 </style>
+<link rel="stylesheet" href="workshop.css">
+<style id="square-buttons">
+/* Square buttons and chips site-wide (Dec 2026) */
+.btn,.chip,.unlock-chip,.radio-pill span{border-radius:0!important}
+.btn{font-family:'GT Eesti Display','Archivo',sans-serif;font-weight:700}
+</style>
 </head>
 <body>
 
@@ -2677,5 +2683,27 @@
   })();
 
 </script>
+
+<div class="sw-pop-bg" id="swPop" role="dialog" aria-modal="true" aria-labelledby="swPopTitle">
+  <div class="sw-pop">
+    <button class="sw-pop-x" id="swPopX" aria-label="Close">&times;</button>
+    <h3 id="swPopTitle">Strategy Workshop</h3>
+    <p class="sw-pop-q sw-pop-q-dark">Strengthen your strategy by thinking alongside other leaders.</p>
+    <p>Join other business owners and leaders for a half-day workshop dedicated to shaping a strategy that drives your business forward.</p>
+    <div class="sw-meta"><span>11 February 2027</span><span class="sw-meta-dark">Melbourne</span></div>
+    <a href="strategy-workshop.html" class="btn btn-black"><span>Learn more</span> &rarr;</a>
+    <button class="sw-pop-later" id="swPopLater">Maybe later</button>
+  </div>
+</div>
+<a href="strategy-workshop.html" class="sw-pill" id="swPill">Strategy Workshop &middot; 11 Feb &rarr;</a>
+<script>{
+  const bg=document.getElementById('swPop'),pill=document.getElementById('swPill');
+  const close=()=>{bg.classList.remove('show');pill.classList.add('show');};
+  setTimeout(()=>bg.classList.add('show'),1200);
+  document.getElementById('swPopX').onclick=close;
+  document.getElementById('swPopLater').onclick=close;
+  bg.addEventListener('click',e=>{if(e.target===bg)close();});
+  document.addEventListener('keydown',e=>{if(e.key==='Escape')close();});
+}</script>
 </body>
 </html>

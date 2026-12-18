@@ -1,0 +1,344 @@
+/* ===== Strategy Workshop promo (mockup) ===== */
+.sw-band{background:var(--red);color:var(--black);--ink:var(--black);margin-top:56px;padding:44px var(--jp-bleed,48px);margin-left:calc(-1 * var(--jp-bleed,48px));max-width:var(--jp-width,832px);position:relative}
+.sw-band .sw-eyebrow{font-family:'Inter',sans-serif;font-size:13px;font-weight:600;letter-spacing:.06em;text-transform:uppercase;opacity:.8}
+.sw-band h3{font-family:'Bodoni Moda',serif;font-weight:500;font-size:clamp(28px,3.6vw,42px);line-height:1.08;margin:12px 0 14px;color:var(--black)}
+.sw-band p{font-size:16px;line-height:1.55;max-width:560px;color:var(--black)}
+.sw-meta{display:flex;flex-wrap:wrap;gap:8px 22px;margin:20px 0 28px;font-size:14px;font-weight:600}
+.sw-meta span{border-top:1px solid rgba(10,10,9,.35);padding-top:8px}
+.sw-band .btn-black:hover{background:var(--black);color:var(--red)}
+@media (max-width:640px){.sw-band{padding:32px var(--jp-bleed,20px)}}
+
+/* Home pop up */
+.sw-pop-bg{position:fixed;inset:0;background:rgba(10,10,9,.72);backdrop-filter:blur(4px);z-index:900;display:grid;place-items:center;padding:20px;opacity:0;pointer-events:none;transition:opacity .4s}
+.sw-pop-bg.show{opacity:1;pointer-events:auto}
+.sw-pop{background:var(--red);color:var(--black);width:min(520px,100%);padding:44px 40px 38px;position:relative;transform:translateY(24px);transition:transform .5s cubic-bezier(.2,.8,.2,1)}
+.sw-pop-bg.show .sw-pop{transform:none}
+.sw-pop .sw-eyebrow{font-family:'Inter',sans-serif;font-size:13px;font-weight:600;letter-spacing:.06em;text-transform:uppercase;opacity:.8}
+.sw-pop h3{font-family:'Bodoni Moda',serif;font-weight:500;font-size:clamp(32px,6vw,46px);line-height:1.04;margin:12px 0 14px;color:var(--black)}
+.sw-pop p{font-size:16px;line-height:1.55;color:var(--black)}
+.sw-pop .sw-meta span{border-color:rgba(10,10,9,.35)}
+.sw-pop-x{position:absolute;top:14px;right:16px;width:44px;height:44px;border:none;background:none;font-size:28px;line-height:1;cursor:pointer;color:var(--black)}
+.sw-pop-later{display:block;margin-top:16px;background:none;border:none;font:500 14px 'Inter',sans-serif;color:var(--black);text-decoration:underline;cursor:pointer;padding:6px 0}
+.sw-pill{position:fixed;left:24px;bottom:24px;z-index:800;background:var(--red);color:var(--black);font:600 13px 'Inter',sans-serif;letter-spacing:.06em;text-transform:uppercase;padding:14px 22px;border-radius:100px;display:none;box-shadow:0 8px 30px rgba(0,0,0,.4)}
+.sw-pill.show{display:inline-flex}
+
+/* Workshop page */
+.sw-hero-meta{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:1px;background:var(--line);margin-top:48px;max-width:var(--jp-width,832px)}
+.sw-hero-meta div{background:var(--black);padding:22px 20px}
+.sw-hero-meta b{display:block;font:600 12px 'Inter',sans-serif;letter-spacing:.06em;text-transform:uppercase;color:var(--grey);margin-bottom:8px}
+.sw-hero-meta span{font-size:17px;color:var(--ink)}
+@media (max-width:760px){.sw-hero-meta{grid-template-columns:repeat(2,minmax(0,1fr))}}
+.sw-steps{list-style:none;padding:0;margin:36px 0 0;max-width:var(--jp-width,832px);border-top:1px solid var(--line)}
+.sw-steps li{display:grid;grid-template-columns:90px minmax(0,1fr);gap:20px;padding:22px 0;border-bottom:1px solid var(--line)}
+.sw-steps .t{color:var(--red);font-weight:600;font-size:14px}
+.sw-steps h4{font-size:19px;margin-bottom:6px;color:var(--ink)}
+.sw-steps p{color:var(--ink);opacity:.8;font-size:15px}
+.sw-take{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px;margin-top:36px;max-width:var(--jp-width,832px)}
+.sw-take div{border:1px solid var(--line);padding:26px 22px}
+.sw-take h4{font-size:18px;margin-bottom:8px;color:var(--ink)}
+.sw-take p{font-size:15px;color:var(--ink);opacity:.8}
+@media (max-width:760px){.sw-take{grid-template-columns:minmax(0,1fr)}}
+.sw-note{font-size:12px;color:var(--grey);margin-top:14px}
+.sw-band .btn-black,.sw-pop .btn-black{color:#E3DDD3;border-color:var(--black)}
+.sw-band .brand-logo-i{color:#E3DDD3}
+
+/* v2: beige text on red, GT Eesti for capitalised text, square buttons */
+.sw-band,.sw-pop{color:#E3DDD3;--ink:#E3DDD3}
+.sw-band h3,.sw-pop h3,.sw-band p,.sw-pop p,.sw-meta,.sw-pop-later,.sw-pop-x{color:#E3DDD3}
+.sw-band .sw-eyebrow,.sw-pop .sw-eyebrow,.sw-meta,.sw-band h3,.sw-pop h3,.sw-band .btn,.sw-pop .btn,.sw-pill,.sw-hero-meta b,#view-workshop .btn{font-family:'GT Eesti Display','Archivo',sans-serif}
+.sw-band h3,.sw-pop h3{font-weight:800;text-transform:uppercase;letter-spacing:-.01em}
+.sw-meta{text-transform:uppercase;letter-spacing:.04em;font-size:14px}
+.sw-meta span{border-top-color:rgba(227,221,211,.45)}
+.sw-band .brand-logo,.sw-band .brand-logo-i{color:#E3DDD3}
+.sw-band .btn,.sw-pop .btn,.sw-pill,#view-workshop .btn{border-radius:0}
+.sw-pop .sw-meta span,.sw-band .sw-meta span{border-top-color:rgba(227,221,211,.45)}
+@media (max-width:640px){.sw-band{max-width:none;width:calc(100% + 2 * var(--jp-bleed,20px))}}
+.sw-band.sw-top{margin-top:44px;margin-bottom:48px}
+/* v3: one full-width line, text spans the box */
+.sw-band p,.sw-pop p{max-width:none}
+.sw-band .sw-meta,.sw-pop .sw-meta{border-top:1px solid rgba(227,221,211,.45);padding-top:12px;gap:8px 32px}
+.sw-band .sw-meta span,.sw-pop .sw-meta span{border-top:none;padding-top:0}
+
+/* Workshop page v2 */
+#view-workshop .lede + .lede{margin-top:16px}
+#view-workshop .s-head .lede{max-width:760px}
+.sw-list{list-style:none;padding:0;margin:40px 0 0;max-width:var(--jp-width,832px);border-top:1px solid var(--line)}
+.sw-list li{display:grid;grid-template-columns:44px minmax(0,1fr);gap:16px;align-items:baseline;padding:22px 0;border-bottom:1px solid var(--line)}
+.sw-list .sw-arrow{color:var(--red);font-size:20px}
+.sw-list p{font-size:clamp(17px,1.8vw,20px);color:var(--ink);line-height:1.45}
+.sw-band.sw-outcome{margin-top:48px}
+.sw-band.sw-outcome p{font-family:'GT Eesti Display','Archivo',sans-serif;font-weight:700;font-size:clamp(22px,2.6vw,30px);line-height:1.25;margin-top:12px}
+
+/* Workshop page v3: full-width website layout */
+#view-workshop .sw-sec{padding:min(12vh,110px) 0}
+#view-workshop .sw-hero{padding-top:min(16vh,140px)}
+#view-workshop .ex-title{width:fit-content;max-width:none}
+.sw-split{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,6fr);gap:clamp(32px,6vw,96px);margin-top:56px;align-items:start}
+.sw-big{font-family:'GT Eesti Display','Archivo',sans-serif;font-weight:700;font-size:clamp(24px,2.6vw,34px);line-height:1.2;color:var(--ink)}
+.sw-split .cta-row{margin-top:36px}
+.sw-copy p{font-size:17px;line-height:1.65;color:var(--ink)}
+.sw-copy p + p{margin-top:18px}
+.sw-cards{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:1px;background:var(--line);border:1px solid var(--line);margin-top:56px}
+.sw-card{background:var(--black);padding:36px 28px 44px;min-height:240px;display:flex;flex-direction:column;justify-content:space-between;gap:40px;transition:background .3s}
+.sw-card .sw-arrow{color:var(--red);font-size:26px}
+.sw-card p{font-family:'GT Eesti Display','Archivo',sans-serif;font-weight:700;font-size:clamp(19px,1.6vw,22px);line-height:1.3;color:var(--ink)}
+@media (hover:hover){.sw-card:hover{background:var(--beige)}.sw-card:hover p{color:var(--black)}}
+.sw-outcome{background:var(--red);color:#E3DDD3;margin-top:40px;padding:clamp(36px,5vw,64px);display:grid;grid-template-columns:minmax(0,3fr) minmax(0,9fr);gap:32px;align-items:baseline}
+.sw-outcome .sw-eyebrow{font-family:'GT Eesti Display','Archivo',sans-serif;font-weight:700;font-size:14px;letter-spacing:.06em;text-transform:uppercase}
+.sw-outcome p{font-family:'GT Eesti Display','Archivo',sans-serif;font-weight:700;font-size:clamp(24px,3vw,40px);line-height:1.2;color:#E3DDD3}
+#view-workshop .join-panel.sw-form{margin:0;max-width:none;width:auto}
+#view-workshop .sw-form .form-row{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}
+@media (max-width:1000px){.sw-cards{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media (max-width:860px){.sw-split{grid-template-columns:minmax(0,1fr);margin-top:40px}.sw-outcome{grid-template-columns:minmax(0,1fr);gap:12px}}
+@media (max-width:560px){.sw-cards{grid-template-columns:minmax(0,1fr)}.sw-card{min-height:0;gap:20px}#view-workshop .sw-form .form-row{grid-template-columns:minmax(0,1fr)}}
+#view-workshop h2.ex-title{font-size:clamp(34px,5vw,58px);line-height:1.12}
+#view-workshop .sw-hero h2.ex-title{font-size:clamp(38px,6.4vw,84px);line-height:1.05}
+.sw-big + .sw-copy{margin-top:24px}
+#experience .sw-big{font-size:clamp(22px,2.2vw,28px);line-height:1.3}
+@media (min-width:1100px){#view-workshop .sw-hero h2.ex-title{font-size:68px;white-space:nowrap}}
+
+/* Workshop page v4: THiNK home-style hero and panels */
+.sw-home{min-height:auto}
+.sw-home .home-hero{padding-bottom:min(10vh,90px)}
+.sw-home .hero-lede{font-weight:700;font-size:clamp(20px,2.2vw,28px);max-width:640px}
+.sw-intro{border-top:1px solid var(--line)}
+.sw-intro.sw-sec{padding-top:min(10vh,90px)}
+.sw-panels{grid-template-columns:repeat(4,minmax(0,1fr));margin-top:56px;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.sw-panel{cursor:default;min-height:320px;padding:40px 30px;border-right:1px solid var(--line);gap:28px}
+.sw-panel:last-child{border-right:none}
+.sw-panel .panel-title{margin:0 0 14px}
+.sw-pt{font-family:'GT Eesti Display','Archivo',sans-serif;font-weight:700;font-size:clamp(20px,1.8vw,24px);line-height:1.25;color:var(--ink);transition:color .45s}
+@media (hover:hover){.sw-panel:hover{background-color:var(--ink)}.sw-panel:hover .sw-pt{color:var(--black)}}
+@media (max-width:1000px){.sw-panels{grid-template-columns:repeat(2,minmax(0,1fr))}.sw-panel:nth-child(2){border-right:none}.sw-panel:nth-child(-n+2){border-bottom:1px solid var(--line)}}
+@media (max-width:600px){.sw-panels{grid-template-columns:minmax(0,1fr)}.sw-panel{border-right:none;border-bottom:1px solid var(--line);min-height:0}}
+.sw-home .home-hero{max-width:1180px;padding-left:32px;padding-right:32px}
+.sw-home .hero-flourish{display:none}
+.sw-panel{justify-content:flex-start}
+.sw-panel .panel-num{margin-bottom:40px}
+
+/* Workshop page v5 */
+.sw-home .hero-lede{max-width:none}
+.sw-beige{background:var(--beige);--ink:var(--black);color:var(--black);padding:min(14vh,120px) 0;position:relative;z-index:2}
+.sw-beige .sw-split{margin-top:0;align-items:center}
+.sw-statement{font-family:'GT Eesti Display','Archivo',sans-serif;font-weight:800;text-transform:uppercase;font-size:clamp(34px,4.6vw,64px);line-height:1;letter-spacing:-.01em;color:var(--black)}
+.sw-beige .sw-copy p{color:var(--black);font-size:18px}
+.sw-copy p{font-size:18px}
+.sw-explore{padding-bottom:0}
+.sw-explore .sw-panels{margin-top:64px}
+.sw-panel{min-height:min(52vh,460px);padding:48px 40px;justify-content:space-between}
+.sw-panel .panel-num{margin-bottom:0}
+.sw-panel .panel-tag{margin-top:6px}
+@media (hover:hover){.sw-panel:hover{background-color:var(--ink)}.sw-panel:hover .panel-emphasis,.sw-panel:hover .panel-tag{color:var(--black)}.sw-panel:hover .panel-title::after{width:48px}}
+.sw-red{background:var(--red);color:#E3DDD3;padding:min(14vh,120px) 0;position:relative;z-index:2}
+.sw-red .sw-eyebrow{font-family:'GT Eesti Display','Archivo',sans-serif;font-weight:700;font-size:14px;letter-spacing:.06em;text-transform:uppercase;display:block;margin-bottom:22px}
+.sw-red p{font-family:'GT Eesti Display','Archivo',sans-serif;font-weight:800;text-transform:uppercase;font-size:clamp(30px,4.4vw,60px);line-height:1.04;letter-spacing:-.01em;color:#E3DDD3;max-width:1050px}
+.sw-join .ex-title{color:var(--black)}
+.sw-join .sw-split{align-items:start}
+.sw-join .sw-big{color:var(--black)}
+.sw-join .waitlist-form .field label{color:var(--black)}
+.sw-join .waitlist-form input{color:var(--black);border-color:rgba(10,10,9,.35)}
+.sw-join .form-success h3,.sw-join .form-success p{color:var(--black)}
+.sw-form{padding-top:8px}
+
+/* Workshop page v6: tighter spacing, quick facts, case study, sticky CTA */
+html{scroll-behavior:smooth;scroll-padding-top:80px}
+#view-workshop .sw-sec{padding:min(9vh,72px) 0}
+.sw-home .home-hero{padding-top:min(14vh,120px);padding-bottom:48px}
+.sw-beige,.sw-red{padding:min(9vh,72px) 0}
+.sw-explore{padding-bottom:0!important}
+.sw-explore .sw-panels{margin-top:40px}
+.sw-panel{min-height:min(40vh,340px);padding:40px 36px}
+.sw-split{margin-top:40px}
+.sw-facts{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));border-top:1px solid var(--line);margin-bottom:56px}
+.sw-facts div{padding:22px 24px 0 0}
+.sw-facts b{display:block;font-family:'GT Eesti Display','Archivo',sans-serif;font-weight:700;font-size:13px;letter-spacing:.06em;text-transform:uppercase;color:var(--red);margin-bottom:8px}
+.sw-facts span{font-family:'GT Eesti Display','Archivo',sans-serif;font-weight:700;font-size:clamp(17px,1.6vw,21px);line-height:1.3;color:var(--ink)}
+.sw-out{display:flex;align-items:flex-end;justify-content:space-between;gap:40px;flex-wrap:wrap}
+.sw-out > div{flex:1 1 560px}
+.sw-red .btn-black{color:#E3DDD3;border-radius:0}
+.sw-case{border:1px solid var(--line);padding:clamp(26px,3vw,40px);background:var(--panel)}
+.sw-case-tag{font-family:'GT Eesti Display','Archivo',sans-serif;font-weight:700;font-size:13px;letter-spacing:.06em;text-transform:uppercase;color:var(--red)}
+.sw-case h3{font-family:'GT Eesti Display','Archivo',sans-serif;font-weight:800;text-transform:uppercase;font-size:clamp(24px,2.4vw,32px);line-height:1.05;margin:10px 0 22px;color:var(--ink)}
+.sw-case-figs{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:20px;border-top:1px solid var(--line);border-bottom:1px solid var(--line);padding:18px 0;margin-bottom:20px}
+.sw-case-figs b{display:block;font-family:'GT Eesti Display','Archivo',sans-serif;font-weight:800;font-size:clamp(34px,4vw,52px);line-height:1;color:var(--red)}
+.sw-case-figs span{font-size:14px;color:var(--grey)}
+.sw-case p{font-size:16px;line-height:1.6;color:var(--ink)}
+.sw-case-rel{margin-top:16px;padding-left:16px;border-left:2px solid var(--red)}
+.sw-case-rel b{display:block;font-family:'GT Eesti Display','Archivo',sans-serif;font-size:13px;letter-spacing:.06em;text-transform:uppercase;margin-bottom:4px}
+.sw-sticky{position:fixed;right:24px;bottom:24px;z-index:800;background:var(--red);color:#E3DDD3;font-family:'GT Eesti Display','Archivo',sans-serif;font-weight:700;font-size:13px;letter-spacing:.06em;text-transform:uppercase;padding:16px 24px;box-shadow:0 8px 30px rgba(0,0,0,.4);opacity:0;transform:translateY(16px);pointer-events:none;transition:opacity .3s,transform .3s}
+.sw-sticky.show{opacity:1;transform:none;pointer-events:auto}
+@media (max-width:760px){.sw-facts{grid-template-columns:minmax(0,1fr)}.sw-facts div{padding:16px 0;border-bottom:1px solid var(--line)}.sw-sticky{left:16px;right:16px;bottom:16px;text-align:center}}
+.sw-home .wrap .sw-facts{margin-bottom:40px}
+
+/* v7: explore as dot points */
+.sw-explore-grid{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,6fr);gap:clamp(32px,6vw,96px);align-items:start}
+.sw-explore-head{position:sticky;top:110px}
+.sw-dots{list-style:none;margin:0;padding:0;position:relative}
+.sw-dots::before{content:"";position:absolute;left:11px;top:22px;bottom:22px;width:2px;background:linear-gradient(var(--red),rgba(235,28,36,.15))}
+.sw-dots li{display:grid;grid-template-columns:24px minmax(0,1fr);gap:28px;padding:22px 0;position:relative}
+.sw-dot{width:24px;height:24px;border-radius:50%;background:var(--black);border:2px solid var(--red);margin-top:10px;position:relative;z-index:1;transition:background .3s,box-shadow .3s}
+.sw-dot::after{content:"";position:absolute;inset:5px;border-radius:50%;background:var(--red)}
+.sw-dots h3{font-family:'GT Eesti Display','Archivo',sans-serif;font-weight:800;text-transform:uppercase;font-size:clamp(30px,3.6vw,48px);line-height:1;letter-spacing:-.01em;color:var(--ink);transition:color .3s}
+.sw-dots p{font-size:18px;line-height:1.55;color:var(--ink);opacity:.85;margin-top:10px;max-width:460px}
+@media (hover:hover){.sw-dots li:hover .sw-dot{background:var(--red);box-shadow:0 0 0 8px rgba(235,28,36,.18)}.sw-dots li:hover h3{color:var(--red)}}
+@media (max-width:860px){.sw-explore-grid{grid-template-columns:minmax(0,1fr)}.sw-explore-head{position:static}}
+#view-workshop #explore.sw-sec{padding-bottom:24px}
+
+/* v8: Express Interest on red, why without case study */
+.sw-red-form{background:var(--red);--ink:#E3DDD3;color:#E3DDD3;padding:min(9vh,72px) 0;position:relative;z-index:2}
+.sw-red-form .sw-split{margin-top:0;align-items:start}
+.sw-red-form .ex-title{color:#E3DDD3}
+.sw-red-form .ex-title::after{background:#E3DDD3}
+.sw-red-form .sw-big,.sw-red-form .sw-copy p{color:#E3DDD3}
+.sw-red-form .waitlist-form label{color:#E3DDD3}
+.sw-red-form .waitlist-form input{color:#E3DDD3;border-color:rgba(227,221,211,.55);background:transparent}
+.sw-red-form .waitlist-form input:focus{border-color:#E3DDD3;outline:none}
+.sw-red-form .waitlist-form button[type="submit"]{background:var(--black);color:#E3DDD3;border-radius:0}
+.sw-red-form .waitlist-form button[type="submit"]:hover{background:#E3DDD3;color:var(--black)}
+.sw-red-form .form-error,.sw-red-form .form-error a{color:#E3DDD3!important}
+.sw-red-form .form-success h3,.sw-red-form .form-success p{color:#E3DDD3}
+#why .sw-split{grid-template-columns:minmax(0,5fr) minmax(0,6fr)}
+
+/* v9: Express Interest beige, turns red while filling in */
+.sw-ei{--c:var(--black);background:var(--beige);color:var(--c);padding:min(9vh,72px) 0;position:relative;z-index:2;transition:background-color .45s ease,color .45s ease}
+.sw-ei:focus-within{background:var(--red);--c:#E3DDD3}
+.sw-ei .sw-split{margin-top:0;align-items:start}
+.sw-ei .ex-title,.sw-ei .sw-big,.sw-ei .sw-copy p,.sw-ei .waitlist-form label,.sw-ei .form-success h3,.sw-ei .form-success p{color:var(--c);transition:color .45s ease}
+.sw-ei .ex-title::after{background:var(--red);transition:background-color .45s ease}
+.sw-ei:focus-within .ex-title::after{background:#E3DDD3}
+.sw-ei .waitlist-form input{color:var(--c);background:transparent;border-color:rgba(10,10,9,.35);transition:border-color .45s ease,color .45s ease}
+.sw-ei:focus-within .waitlist-form input{border-color:rgba(227,221,211,.55)}
+.sw-ei .waitlist-form input:focus{outline:none;border-color:var(--c)}
+.sw-ei .waitlist-form button[type="submit"]{background:var(--black);color:#E3DDD3;border-radius:0}
+.sw-ei .waitlist-form button[type="submit"]:hover{background:var(--red);color:#E3DDD3}
+.sw-ei:focus-within .waitlist-form button[type="submit"]:hover{background:#E3DDD3;color:var(--black)}
+.sw-ei .form-error,.sw-ei .form-error a{color:var(--c)!important}
+.sw-ei{border-bottom:1px solid rgba(10,10,9,.3)}
+
+/* v10: only the form panel turns red, on hover or while filling in */
+.sw-ei:focus-within{background:var(--beige);--c:var(--black)}
+.sw-ei:focus-within .ex-title::after{background:var(--red)}
+.sw-ei:focus-within .waitlist-form input{border-color:rgba(10,10,9,.35)}
+.sw-ei .sw-form{--c:var(--black);padding:clamp(28px,3vw,44px);margin:-12px 0;transition:background-color .45s ease}
+.sw-ei .sw-form label,.sw-ei .sw-form input,.sw-ei .sw-form .form-success h3,.sw-ei .sw-form .form-success p,.sw-ei .sw-form .form-error,.sw-ei .sw-form .form-error a{color:var(--c)!important}
+.sw-ei .sw-form:hover,.sw-ei .sw-form:focus-within{background:var(--red);--c:#E3DDD3}
+.sw-ei .sw-form:hover .waitlist-form input,.sw-ei .sw-form:focus-within .waitlist-form input{border-color:rgba(227,221,211,.6)}
+.sw-ei .sw-form:hover .waitlist-form input:focus,.sw-ei .sw-form:focus-within .waitlist-form input:focus{border-color:#E3DDD3}
+.sw-ei .sw-form:hover .waitlist-form button[type="submit"]:hover,.sw-ei .sw-form:focus-within .waitlist-form button[type="submit"]:hover{background:#E3DDD3;color:var(--black)}
+.sw-explore-head{position:static}
+
+/* v11: five-part facts strip */
+.sw-facts.sw-facts5{grid-template-columns:minmax(0,1fr) minmax(0,.8fr) minmax(0,1.25fr) minmax(0,1.25fr) minmax(0,1.25fr);border-top:1px solid var(--line);border-bottom:1px solid var(--line);margin-bottom:40px}
+.sw-facts5 > div{padding:24px 22px 26px;border-left:1px solid var(--line)}
+.sw-facts5 > div:first-child{border-left:none;padding-left:0}
+.sw-facts5 .sw-key span{font-size:clamp(22px,2.2vw,30px);line-height:1.1;color:var(--ink)}
+@media (max-width:1000px){.sw-facts.sw-facts5{grid-template-columns:repeat(2,minmax(0,1fr))}.sw-facts5 > div{border-left:none;padding:18px 0;border-bottom:1px solid var(--line)}.sw-facts5 > div:nth-child(even){padding-left:20px;border-left:1px solid var(--line)}.sw-facts5 > div:last-child{grid-column:1/-1;border-bottom:none;padding-left:0;border-left:none}}
+@media (max-width:520px){.sw-facts.sw-facts5{grid-template-columns:minmax(0,1fr)}.sw-facts5 > div:nth-child(even){padding-left:0;border-left:none}}
+.sw-facts.sw-facts5{grid-template-columns:minmax(0,1.25fr) minmax(0,.9fr) minmax(0,1.2fr) minmax(0,1.2fr) minmax(0,1.2fr)}
+.sw-facts5 .sw-key span{font-size:clamp(20px,1.9vw,26px);white-space:nowrap}
+@media (max-width:1000px){.sw-facts.sw-facts5{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media (max-width:520px){.sw-facts.sw-facts5{grid-template-columns:minmax(0,1fr)}.sw-facts5 .sw-key span{white-space:normal}}
+
+/* v12: what it is / you leave with, then workshop details */
+.sw-info{margin-bottom:48px;border-top:1px solid var(--line)}
+.sw-info-main{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:0}
+.sw-info-main > div{padding:30px 40px 32px 0}
+.sw-info-main > div + div{padding-left:40px;border-left:1px solid var(--line)}
+.sw-info b,.sw-info-title,.sw-info dt{display:block;font-family:'GT Eesti Display','Archivo',sans-serif;font-weight:700;font-size:13px;letter-spacing:.06em;text-transform:uppercase;color:var(--red)}
+.sw-info-main p{font-family:'GT Eesti Display','Archivo',sans-serif;font-weight:700;font-size:clamp(22px,2.4vw,32px);line-height:1.2;color:var(--ink);margin-top:12px}
+.sw-info-details{display:flex;align-items:center;gap:32px;flex-wrap:wrap;background:var(--panel);border:1px solid var(--line);padding:20px 28px}
+.sw-info-title{color:var(--ink);opacity:.7}
+.sw-info dl{display:flex;flex-wrap:wrap;gap:12px 40px;margin:0}
+.sw-info dl > div{display:flex;align-items:baseline;gap:12px}
+.sw-info dd{margin:0;font-family:'GT Eesti Display','Archivo',sans-serif;font-weight:700;font-size:18px;color:var(--ink)}
+@media (max-width:760px){.sw-info-main{grid-template-columns:minmax(0,1fr)}.sw-info-main > div{padding:22px 0}.sw-info-main > div + div{padding-left:0;border-left:none;border-top:1px solid var(--line)}.sw-info-details{flex-direction:column;align-items:flex-start;gap:14px;padding:20px}.sw-info dl{flex-direction:column;gap:10px}.sw-info dl > div{flex-direction:column;gap:2px}}
+
+/* v13: date ticket + from/to statement */
+.sw-hero-grid{display:grid!important;grid-template-columns:minmax(0,1fr) auto;gap:clamp(32px,5vw,80px);align-items:center}
+.sw-ticket{position:relative;display:flex;flex-direction:column;width:clamp(260px,24vw,320px);background:var(--beige);color:var(--black);padding:30px 30px 26px;text-decoration:none;transform:rotate(3deg);box-shadow:0 30px 60px rgba(0,0,0,.45);transition:transform .45s cubic-bezier(.2,.8,.2,1)}
+.sw-ticket:hover{transform:rotate(0) translateY(-6px)}
+.sw-ticket-top{font-family:'GT Eesti Display','Archivo',sans-serif;font-weight:700;font-size:13px;letter-spacing:.08em;text-transform:uppercase;color:var(--red)}
+.sw-ticket-day{font-family:'Bodoni 72','Bodoni Moda',Georgia,serif;font-weight:500;font-size:clamp(110px,11vw,150px);line-height:.85;color:var(--red);margin-top:10px;letter-spacing:-.03em}
+.sw-ticket-month{font-family:'GT Eesti Display','Archivo',sans-serif;font-weight:800;text-transform:uppercase;font-size:24px;letter-spacing:-.005em;margin-top:6px}
+.sw-ticket-cut{position:relative;display:block;height:0;border-top:2px dashed rgba(10,10,9,.35);margin:22px -30px 18px}
+.sw-ticket-cut::before,.sw-ticket-cut::after{content:"";position:absolute;top:-13px;width:24px;height:24px;border-radius:50%;background:var(--black)}
+.sw-ticket-cut::before{left:-12px}.sw-ticket-cut::after{right:-12px}
+.sw-ticket-row{font-size:16px;line-height:1.4;color:var(--black)}
+.sw-ticket-row b{font-family:'GT Eesti Display','Archivo',sans-serif;font-weight:800;text-transform:uppercase;font-size:20px}
+.sw-ticket-row + .sw-ticket-row{margin-top:6px}
+.sw-ticket-go{margin-top:20px;align-self:flex-start;background:var(--black);color:#E3DDD3;font-family:'GT Eesti Display','Archivo',sans-serif;font-weight:700;font-size:13px;letter-spacing:.06em;text-transform:uppercase;padding:12px 16px;transition:background .3s}
+.sw-ticket:hover .sw-ticket-go{background:var(--red)}
+.sw-arc{display:grid;grid-template-columns:minmax(0,1fr) auto minmax(0,1fr);gap:clamp(20px,3vw,48px);align-items:center;margin:24px 0 64px}
+.sw-arc b{display:block;font-family:'GT Eesti Display','Archivo',sans-serif;font-weight:700;font-size:13px;letter-spacing:.08em;text-transform:uppercase;color:var(--grey);margin-bottom:12px}
+.sw-arc-from p{font-family:'GT Eesti Display','Archivo',sans-serif;font-weight:800;text-transform:uppercase;font-size:clamp(26px,3vw,42px);line-height:1;letter-spacing:-.01em;color:var(--ink)}
+.sw-arc-to p{font-family:'Bodoni 72','Bodoni Moda',Georgia,serif;font-weight:500;font-size:clamp(30px,3.4vw,48px);line-height:1;color:var(--red)}
+.sw-arc-arrow{font-size:clamp(48px,6vw,90px);line-height:1;color:var(--red);font-family:'GT Eesti Display','Archivo',sans-serif;font-weight:800;animation:swNudge 2.4s ease-in-out infinite}
+@keyframes swNudge{0%,100%{transform:translateX(0)}50%{transform:translateX(10px)}}
+@media (prefers-reduced-motion:reduce){.sw-arc-arrow{animation:none}.sw-ticket{transition:none}}
+@media (max-width:900px){.sw-hero-grid{grid-template-columns:minmax(0,1fr)}.sw-ticket{transform:rotate(0);width:100%;max-width:360px;margin-top:8px}.sw-arc{grid-template-columns:minmax(0,1fr);gap:12px}.sw-arc-arrow{transform:rotate(90deg);animation:none;font-size:48px}}
+.sw-ticket.reveal.in{transform:rotate(3deg)}
+.sw-ticket.reveal.in:hover{transform:rotate(0) translateY(-6px)}
+.sw-ticket-day{margin-bottom:-14px}
+.sw-arc{margin-bottom:24px}
+@media (max-width:900px){.sw-ticket.reveal.in{transform:none}}
+@media (max-width:900px){.sw-arc{grid-template-areas:"from" "arrow" "to"}.sw-arc-from{grid-area:from}.sw-arc-arrow{grid-area:arrow;justify-self:start;transform:rotate(90deg)}.sw-arc-to{grid-area:to}.sw-home .home-hero{padding-top:110px}.sw-arc{margin-top:40px}}
+
+/* v14: intro as big read (Version 1) */
+.sw-read{padding:min(11vh,96px) 0}
+.sw-read .opD-big{font-family:'GT Eesti Display','Archivo',sans-serif;font-weight:700;font-size:clamp(28px,3.6vw,52px);line-height:1.18;letter-spacing:-.01em;max-width:1100px;color:var(--black)}
+.sw-read mark{background:linear-gradient(transparent 62%,rgba(235,28,36,.85) 62%,rgba(235,28,36,.85) 92%,transparent 92%);color:inherit;padding:0 .08em}
+.sw-read-small{font-size:clamp(17px,1.5vw,20px);line-height:1.6;color:var(--black);max-width:640px;margin-top:40px}
+
+/* v15: red calendar page date card */
+.dcA{position:relative;display:flex;flex-direction:column;align-items:center;text-align:center;width:300px;background:var(--red);color:#E3DDD3;padding:44px 28px 28px;box-shadow:0 28px 60px rgba(0,0,0,.5);text-decoration:none;transition:transform .4s cubic-bezier(.2,.8,.2,1)}
+.dcA.reveal.in:hover,.dcA:hover{transform:translateY(-8px)}
+.dcA-bind{position:absolute;top:0;left:0;right:0;height:22px;background:var(--black);display:flex;justify-content:center;gap:120px}
+.dcA-bind i{width:14px;height:34px;border-radius:8px;background:#E3DDD3;margin-top:-16px;box-shadow:0 0 0 4px var(--black)}
+.dcA-month{font-family:'GT Eesti Display','Archivo',sans-serif;font-weight:800;text-transform:uppercase;font-size:24px;letter-spacing:.08em;margin-top:10px}
+.dcA-day{font-family:'Bodoni 72','Bodoni Moda',Georgia,serif;font-weight:500;font-size:170px;line-height:.9;margin-top:14px}
+.dcA-year{font-family:'GT Eesti Display','Archivo',sans-serif;font-weight:700;font-size:18px;letter-spacing:.2em}
+.dcA-meta{border-top:2px solid rgba(227,221,211,.5);margin-top:22px;padding-top:18px;font-size:16px;line-height:1.45;width:100%}
+.dcA-meta b{display:block;font-family:'GT Eesti Display','Archivo',sans-serif;font-weight:800;text-transform:uppercase;font-size:20px;margin-bottom:4px}
+.dcA-go{margin-top:20px;background:#E3DDD3;color:var(--black);font-family:'GT Eesti Display','Archivo',sans-serif;font-weight:700;font-size:13px;letter-spacing:.06em;text-transform:uppercase;padding:13px 18px;width:100%;transition:background .3s,color .3s}
+.dcA:hover .dcA-go{background:var(--black);color:#E3DDD3}
+@media (max-width:900px){.dcA{width:100%;max-width:340px;margin-top:24px}}
+
+/* v16: one-line heading, timeline full width on the left */
+.sw-ex-h{font-family:'GT Eesti Display','Archivo',sans-serif;font-weight:800;text-transform:uppercase;font-size:clamp(36px,5.4vw,76px);line-height:1;letter-spacing:-.01em;color:var(--ink);margin:0 0 48px}
+.sw-ex-h em{font-family:'Bodoni 72','Bodoni Moda',Georgia,serif;font-style:normal;font-weight:500;text-transform:none;color:var(--red);font-size:1.08em;letter-spacing:-.01em}
+.sw-dots-wide li{grid-template-columns:24px minmax(0,1fr)}
+.sw-dots-wide li > div{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:32px;align-items:baseline}
+.sw-dots-wide p{margin-top:0;max-width:560px;font-size:19px}
+.sw-dots-wide .sw-dot{margin-top:12px}
+@media (max-width:760px){.sw-dots-wide li > div{grid-template-columns:minmax(0,1fr);gap:8px}}
+.sw-dots-wide li > div{align-items:center}.sw-dots-wide li{align-items:center}.sw-dots-wide .sw-dot{margin-top:0}
+
+/* v17: text back under titles; explore sized to match */
+.sw-dots-wide li{align-items:start}
+.sw-dots-wide li > div{display:block}
+.sw-dots-wide .sw-dot{margin-top:10px}
+.sw-dots-wide p{margin-top:10px;max-width:520px;font-size:18px}
+.sw-ex-h em{font-size:1.4em;line-height:.8}
+.sw-ei-list{list-style:none;padding:0;margin:22px 0 0}
+.sw-ei-list li{position:relative;padding-left:30px;font-family:'GT Eesti Display','Archivo',sans-serif;font-weight:700;font-size:clamp(17px,1.5vw,20px);line-height:1.4;color:var(--black)}
+.sw-ei-list li + li{margin-top:10px}
+.sw-ei-list li::before{content:"";position:absolute;left:0;top:.32em;width:14px;height:14px;border-radius:50%;border:2px solid var(--red);box-sizing:border-box;background:radial-gradient(circle,var(--red) 0 3px,transparent 3.5px)}
+.dcA-loc{display:block;font-family:"GT Eesti Display","Archivo",sans-serif;font-weight:700;font-size:17px;letter-spacing:.06em;text-transform:uppercase;margin-bottom:8px}
+.sw-read-small{max-width:none}.sw-read .opD-big{max-width:none}
+.dcA-meta b{font-size:17px;font-weight:700;letter-spacing:.06em;margin-bottom:2px}
+.sw-ei .ex-title{white-space:nowrap;font-size:clamp(30px,3.8vw,54px)!important}
+.dcA{width:340px}.dcA-with{display:block;white-space:nowrap;font-size:15px}@media (max-width:380px){.dcA-with{white-space:normal}}
+@media (min-width:861px){.sw-ei .sw-big{white-space:nowrap;font-size:clamp(20px,1.9vw,27px)}}
+.sw-ei .ex-title + .sw-ei-list{margin-top:36px}
+@media (min-width:901px){.sw-arc{display:flex;align-items:center;gap:clamp(28px,3.5vw,56px)}.sw-arc-from,.sw-arc-to{flex:0 1 auto}.sw-arc-arrow{flex:none;margin-top:28px}}
+@media (min-width:901px){.sw-arc p{white-space:nowrap}.sw-arc{justify-content:flex-start}}@media (max-width:900px){.sw-arc p br{display:none}}
+.dcA-loc{color:var(--black)}
+.sw-pop p + p{margin-top:10px}
+.sw-pop .sw-pop-q{font-family:"GT Eesti Display","Archivo",sans-serif;font-weight:700;font-size:22px;line-height:1.25;margin-bottom:6px}
+.sw-meta .sw-meta-dark{color:var(--black)}
+.sw-band .sw-pop-q{font-family:"GT Eesti Display","Archivo",sans-serif;font-weight:700;font-size:22px;line-height:1.25;margin-bottom:8px}
+.sw-band .sw-meta .sw-meta-dark{color:var(--black)}
+.sw-read-small a{display:inline-block;margin-top:14px;color:var(--black);font-family:"GT Eesti Display","Archivo",sans-serif;font-weight:700;text-decoration:none;border-bottom:2px solid var(--red);padding-bottom:2px;transition:color .3s}
+.sw-read-small a:hover{color:var(--red)}
+.sw-pop .sw-pop-q-dark{color:var(--black)}
+.sw-pill{left:auto;right:24px}

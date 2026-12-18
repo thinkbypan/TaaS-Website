@@ -1,0 +1,70 @@
+/* Workshop page v2 draft */
+.v2-kick{display:block;font-family:'GT Eesti Display','Archivo',sans-serif;font-weight:700;font-size:13px;letter-spacing:.08em;text-transform:uppercase;color:var(--red);margin-bottom:18px}
+.v2-lede{font-family:'GT Eesti Display','Archivo',sans-serif;font-weight:700;font-size:clamp(20px,1.9vw,26px);line-height:1.3;color:var(--ink);max-width:620px;margin-top:8px}
+.v2-sub{font-size:18px;line-height:1.6;color:var(--ink);opacity:.85;max-width:600px;margin-top:16px}
+.v2-when{font-family:'GT Eesti Display','Archivo',sans-serif;font-weight:700;font-size:14px;letter-spacing:.06em;text-transform:uppercase;color:var(--ink);margin-top:26px}
+.v2-when i{font-style:normal;color:var(--red);margin:0 10px}
+.v2-bridge{padding:min(11vh,96px) 0}
+.sw-ex-h.v2-dark{color:var(--black)}
+.v2-bridge-grid{display:grid;grid-template-columns:minmax(0,4fr) minmax(0,7fr);gap:clamp(32px,5vw,80px);align-items:start;margin-top:8px}
+.sw-stat{display:flex;flex-direction:column}
+.sw-stat-n{font-family:'Bodoni 72','Bodoni Moda',Georgia,serif;font-weight:500;font-size:clamp(96px,11vw,160px);line-height:.85;color:var(--red);letter-spacing:-.02em}
+.sw-stat-l{font-family:'GT Eesti Display','Archivo',sans-serif;font-weight:700;font-size:clamp(18px,1.6vw,21px);line-height:1.3;color:var(--black);margin-top:16px;max-width:340px}
+.sw-stat-s{font-family:'GT Eesti Display','Archivo',sans-serif;font-weight:700;font-size:12px;letter-spacing:.08em;text-transform:uppercase;color:rgba(10,10,9,.55);margin-top:12px}
+.v2-bridge .opD-big.v2-mid{font-family:'GT Eesti Display','Archivo',sans-serif;font-weight:700;font-size:clamp(26px,3vw,42px);line-height:1.2;color:var(--black)}
+.v2-bridge mark{background:linear-gradient(transparent 62%,rgba(235,28,36,.85) 62%,rgba(235,28,36,.85) 92%,transparent 92%);color:inherit;padding:0 .08em}
+.v2-small{font-size:18px;line-height:1.65;color:var(--black);margin-top:26px}
+.v2-sop{padding-bottom:24px!important}
+.v2-def{font-family:'GT Eesti Display','Archivo',sans-serif;font-weight:700;font-size:clamp(26px,3.2vw,44px);line-height:1.22;color:var(--ink);max-width:1050px}
+.v2-def em{font-family:'Bodoni 72','Bodoni Moda',Georgia,serif;font-style:normal;font-weight:500;color:var(--red);font-size:1.12em}
+.v2-def-sub{font-size:18px;line-height:1.65;color:var(--ink);opacity:.85;max-width:720px;margin-top:28px;padding-left:20px;border-left:3px solid var(--red)}
+.v2-dots h3{font-size:clamp(24px,2.8vw,38px)!important;line-height:1.1}
+.v2-ei-h{font-family:'GT Eesti Display','Archivo',sans-serif;font-weight:800;text-transform:uppercase;font-size:clamp(30px,3.4vw,48px);line-height:1.02;letter-spacing:-.01em;color:var(--black)}
+.v2-ei-h em{font-family:'Bodoni 72','Bodoni Moda',Georgia,serif;font-style:normal;font-weight:500;text-transform:none;color:var(--red);font-size:1.15em}
+.v2-ei-sub{font-size:18px;line-height:1.6;color:var(--black);margin-top:20px}
+.sw-learn{background:var(--black);padding:min(9vh,72px) 0;position:relative;z-index:2}
+.sw-learn-box{display:grid;grid-template-columns:minmax(0,1fr) auto;grid-template-areas:"k go" "t go" "d go";column-gap:40px;align-items:center;border:2px solid var(--red);padding:clamp(28px,4vw,48px);text-decoration:none;color:var(--ink);transition:background .4s}
+.sw-learn-k{grid-area:k;font-family:'GT Eesti Display','Archivo',sans-serif;font-weight:700;font-size:13px;letter-spacing:.08em;text-transform:uppercase;color:var(--red)}
+.sw-learn-t{grid-area:t;font-family:'GT Eesti Display','Archivo',sans-serif;font-weight:800;text-transform:uppercase;font-size:clamp(28px,3.4vw,46px);line-height:1.05;margin:12px 0}
+.sw-learn-t em{font-family:'Bodoni 72','Bodoni Moda',Georgia,serif;font-style:normal;font-weight:500;text-transform:none;color:var(--red);font-size:1.15em}
+.sw-learn-d{grid-area:d;font-size:17px;line-height:1.55;max-width:600px;color:var(--ink);opacity:.85}
+.sw-learn-go{grid-area:go;background:var(--red);color:#E3DDD3;font-family:'GT Eesti Display','Archivo',sans-serif;font-weight:700;font-size:13px;letter-spacing:.06em;text-transform:uppercase;padding:16px 22px;white-space:nowrap;transition:background .3s,color .3s}
+.sw-learn-box:hover{background:rgba(235,28,36,.08)}
+.sw-learn-box:hover .sw-learn-go{background:#E3DDD3;color:var(--black)}
+@media (max-width:860px){.v2-bridge-grid{grid-template-columns:minmax(0,1fr);gap:28px}.sw-learn-box{grid-template-columns:minmax(0,1fr);grid-template-areas:"k" "t" "d" "go"}.sw-learn-go{justify-self:start;margin-top:22px}}
+
+/* v2b: calmer headings, one type style */
+.v2-h{font-family:'GT Eesti Display','Archivo',sans-serif;font-weight:700;text-transform:none;font-size:clamp(28px,3vw,40px);line-height:1.15;letter-spacing:-.01em;color:var(--ink);margin:0 0 40px}
+.v2-h.v2-dark{color:var(--black)}
+.v2-bridge .opD-big.v2-mid{font-size:clamp(22px,2.2vw,30px);line-height:1.3}
+.sw-stat-n{font-size:clamp(80px,8vw,120px)}
+.v2-def{font-size:clamp(22px,2.4vw,32px);line-height:1.35;max-width:900px}
+.v2-def-sub{border-left:none;padding-left:0;margin-top:20px}
+.v2-dots h3{text-transform:none!important;font-weight:700;font-size:clamp(20px,2vw,26px)!important;line-height:1.3}
+.v2-dots li{padding:16px 0}
+.v2-dots .sw-dot{margin-top:4px}
+.sw-learn-t{text-transform:none;font-weight:700;font-size:clamp(24px,2.6vw,34px)}
+.sw-learn-box{border-width:1px}
+.v2-ei-sub{margin-top:0}
+.v2-def,.v2-def-sub{max-width:none}
+.v2-def mark{background:linear-gradient(transparent 62%,rgba(235,28,36,.85) 62%,rgba(235,28,36,.85) 92%,transparent 92%);color:inherit;padding:0 .08em}
+/* closing banner: two columns */
+.lmC{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,6fr);gap:clamp(32px,5vw,80px);align-items:start;text-decoration:none;color:inherit}
+.lmC-left{font-family:'GT Eesti Display','Archivo',sans-serif;font-weight:700;font-size:clamp(28px,3vw,40px);line-height:1.15;color:var(--ink)}
+.lmC-right{display:block}
+.lmC-t{display:block;font-family:'GT Eesti Display','Archivo',sans-serif;font-weight:700;font-size:20px;color:var(--red)}
+.lmC-d{display:block;font-size:17px;line-height:1.6;color:var(--ink);opacity:.85;margin-top:8px}
+.lmC-go{display:inline-block;margin-top:18px;font-family:'GT Eesti Display','Archivo',sans-serif;font-weight:700;font-size:14px;letter-spacing:.06em;text-transform:uppercase;color:var(--ink);border-bottom:2px solid var(--red);padding-bottom:4px}
+.lmC-go em{font-style:normal;display:inline-block;transition:transform .3s}
+.lmC:hover .lmC-go em{transform:translateX(6px)}
+@media (max-width:760px){.lmC{grid-template-columns:minmax(0,1fr);gap:16px}}
+/* Bridge: option C red stat block */
+.brC{display:grid;grid-template-columns:minmax(0,4fr) minmax(0,7fr);gap:clamp(32px,5vw,72px);align-items:stretch}
+.brC-block{background:var(--red);padding:clamp(28px,3vw,44px);display:flex;flex-direction:column;justify-content:flex-end}
+.brC-block .br-n{display:block;font-family:'Bodoni 72','Bodoni Moda',Georgia,serif;font-weight:500;font-size:clamp(88px,9vw,130px);line-height:.85;color:#E3DDD3;letter-spacing:-.02em}
+.brC-l{font-family:'GT Eesti Display','Archivo',sans-serif;font-weight:700;font-size:19px;line-height:1.35;color:#E3DDD3;margin-top:16px}
+.brC-block small{display:block;font-family:'GT Eesti Display','Archivo',sans-serif;font-weight:700;font-size:12px;letter-spacing:.08em;text-transform:uppercase;color:rgba(227,221,211,.75);margin-top:8px}
+.brC .v2-h{margin-bottom:28px}
+.br-st{font-family:'GT Eesti Display','Archivo',sans-serif;font-weight:700;font-size:clamp(20px,1.9vw,26px);line-height:1.3;color:var(--black)}
+.br-p{font-size:17px;line-height:1.65;color:var(--black);margin-top:18px}
+@media (max-width:860px){.brC{grid-template-columns:minmax(0,1fr)}}

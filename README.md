@@ -14,6 +14,8 @@ build step required.
 | `taas.html`     | THiNK-as-a-Service       |
 | `about.html`    | Who is THiNK             |
 | `survey.html`   | Exchange post-event survey (unlisted) |
+| `strategy-workshop.html` | Strategy Workshop landing page (not in menu; linked from home pop up, Exchange and TaaS) |
+| `workshop.css`  | Styles for the workshop page, pop up and red call-to-action boxes |
 | `styles.css`    | Shared styles + fonts    |
 | `app.js`        | Shared JavaScript        |
 | `netlify.toml`  | Netlify deploy config    |
