@@ -68,3 +68,29 @@
 .br-st{font-family:'GT Eesti Display','Archivo',sans-serif;font-weight:700;font-size:clamp(20px,1.9vw,26px);line-height:1.3;color:var(--black)}
 .br-p{font-size:17px;line-height:1.65;color:var(--black);margin-top:18px}
 @media (max-width:860px){.brC{grid-template-columns:minmax(0,1fr)}}
+.sw-form-head{margin-bottom:28px}
+.sw-form-head span{display:block;font-family:'GT Eesti Display','Archivo',sans-serif;font-weight:700;font-size:13px;letter-spacing:.08em;text-transform:uppercase;color:var(--red)}
+.sw-form-head b{display:block;font-family:'GT Eesti Display','Archivo',sans-serif;font-weight:700;font-size:clamp(24px,2.4vw,32px);line-height:1.15;color:var(--c,var(--black));margin-top:6px;transition:color .45s}
+.sw-ei .sw-form:hover .sw-form-head span,.sw-ei .sw-form:focus-within .sw-form-head span{color:#E3DDD3}
+/* form stays beige and lines up with left column */
+.sw-ei .sw-form,.sw-ei .sw-form:hover,.sw-ei .sw-form:focus-within{background:transparent!important;--c:var(--black);padding:0;margin:0}
+.sw-ei .sw-form:hover .waitlist-form input,.sw-ei .sw-form:focus-within .waitlist-form input{border-color:rgba(10,10,9,.35)}
+.sw-ei .sw-form .waitlist-form input:focus{border-color:var(--black)}
+.sw-ei .sw-form:hover .sw-form-head span,.sw-ei .sw-form:focus-within .sw-form-head span{color:var(--red)}
+.sw-ei .sw-form:hover .waitlist-form button[type="submit"]:hover,.sw-ei .sw-form:focus-within .waitlist-form button[type="submit"]:hover{background:var(--red);color:#E3DDD3}
+.sw-form-head{margin-bottom:24px}
+.sw-ei .sw-form .waitlist-form input:focus{border-bottom:1px solid var(--red)!important;border-color:var(--red)!important}
+.sw-form-head b{font-size:clamp(28px,3vw,40px)!important;line-height:1.15!important;letter-spacing:-.01em}
+.sw-ei .sw-form .sw-form-head{margin-top:-25.5px}
+@media (max-width:860px){.sw-ei .sw-form .sw-form-head{margin-top:32px}}
+/* register: headings both sides, form under "Express Interest" */
+.sw-ei .sw-ei-h{margin-bottom:28px}
+.sw-ei .sw-ei-h + .br-p{margin-top:0}
+.sw-ei .br-p{margin-bottom:28px}
+@media (min-width:861px){.sw-ei #waitlistForm{margin-top:-26px!important}}
+.sw-ei-note{font-size:14px;line-height:1.55;color:rgba(10,10,9,.7);margin-top:18px;max-width:440px}
+/* thank-you state: red box so the THiNK logo stays visible */
+.sw-ei .sw-form .form-success{background:var(--red)!important;padding:clamp(28px,3vw,40px)!important;margin:0!important;text-align:left;border:0!important}
+.sw-ei .sw-form .form-success h3,.sw-ei .sw-form .form-success p,.sw-ei .sw-form .form-success .brand-logo{color:#E3DDD3!important}
+.sw-ei .sw-form .form-success .brand-logo-i{color:var(--black)!important}
+.sw-ei .sw-form .form-success h3{margin-bottom:10px}

@@ -1405,15 +1405,16 @@
   <div class="wrap">
     <div class="sw-split reveal">
       <div>
-        <h2 class="v2-h v2-dark">Invest time in the future of your business</h2>
-        <p class="v2-ei-sub">Join other ambitious business leaders for a half-day thinking experience.</p>
+        <h2 class="v2-h v2-dark sw-ei-h">Join us at the Ideas Factory</h2>
+        <p class="br-p">Invest time in the future of your business. Join other ambitious business leaders for a half-day thinking experience.</p>
         <ul class="sw-ei-list">
           <li>Thursday 11 February 2027</li>
           <li>The Ideas Factory, Melbourne</li>
         </ul>
       </div>
       <div class="sw-form">
-    <form class="waitlist-form reveal" id="waitlistForm">
+        <h2 class="v2-h v2-dark sw-ei-h sw-ei-h2">Express Interest</h2>
+            <form class="waitlist-form reveal" id="waitlistForm">
       <input type="hidden" name="_subject" value="New THiNK Strategy Workshop expression of interest">
       <input type="hidden" name="_template" value="table">
       <input type="hidden" name="_captcha" value="false">
@@ -1428,12 +1429,13 @@
         <div class="field"><label for="phone">Phone</label><input id="phone" name="phone" type="tel" autocomplete="tel" required></div>
       </div>
       <button type="submit" class="btn btn-primary">Register your interest</button>
+      <p class="sw-ei-note">Full details and pricing will be shared in January with those who express interest.</p>
       <p class="form-error" id="waitlistError" hidden style="color:var(--red);font-size:13px;margin-top:12px;">Please make sure you've entered your full name and contact details, then try again. If it keeps happening, email us directly at <a href="mailto:think@paneffect.co" style="color:var(--red);">think@paneffect.co</a>.</p>
     </form>
 
     <div class="form-success" id="formSuccess" hidden>
       <h3>Thank you for your interest.</h3>
-      <p>We'll be in touch with further information about the <strong class="brand-logo">TH<span class="brand-logo-i">i</span>NK</strong> Strategy Workshop.</p>
+      <p>We'll be in touch with further information about the <strong class="brand-logo">TH<span class="brand-logo-i">i</span>NK</strong> Strategy Workshop in January.</p>
     </div>
       </div>
     </div>
@@ -1824,7 +1826,7 @@
   // The account is region ap1; the submissions endpoint below (api.hsforms.com)
   // is global and routes to the right region on its own, so no region is needed.
   var HUBSPOT_PORTAL_ID = '443645477';  // <-- PAN/THiNK HubSpot account (hub) ID
-  var HUBSPOT_WAITLIST_FORM_GUID = '4996eac8-6423-4d14-bbb1-f10f8eac8931'; // Exchange waitlist form
+  var HUBSPOT_WAITLIST_FORM_GUID = '5a57d0ad-24c9-48d7-b9ef-952597e3575e'; // THiNK Strategy Workshop Feb 2027 - Register interest form
   var HUBSPOT_ENQUIRY_FORM_GUID  = '7a35dce4-7920-4a93-bed3-5ef87f4b2bae'; // TaaS enquiry form (taas.html)
   //
   // Each form falls back to emailing think@paneffect.co through formsubmit.co
@@ -1900,8 +1902,7 @@
           lastname:  get('lname'),
           email:     get('email'),
           phone:     get('phone'),
-          think_audience: 'Exchange',                 // tags the contact's source
-          what_are_you_curious_about: get('curious')  // custom contact property
+          strategy_workshop_feb_2027: 'true'          // flags the contact as registered for the Feb 2027 workshop
         });
       } else {
         // Fallback while HubSpot isn't configured yet — original behaviour.
